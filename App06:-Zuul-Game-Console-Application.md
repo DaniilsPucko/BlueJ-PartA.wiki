@@ -27,6 +27,7 @@ The game prototype must include the following new features:-
 3. Card
 4. Office cannot be accessed without a card.
 5. Energy drink - restores 20 hp.
+6. Wooden doll - currently not used in any room.
 
 ## Software Design
 ### UML Use Case Diagram (20 Marks for 10 use cases)
@@ -62,9 +63,16 @@ These walkthroughs should include*
 5. Using each item
 6. Using each command word
 7. Updating the player status and score
-   
-![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
+
 ## Programming Issues (20 marks for 10 issues)
-*Each member of the team must have posted at least 3 issues and a total of 10 issues*
+1. Hard to make a map with understandable navigation.
+2. Huge code pieces for specific rooms, such as Lab in my game, which is opened, only when you have a key in your inventory.
+3. Too many classes, which makes it harder to use methods in Game class.
+4. Using an ArrayList instead of Hash-map for storing all the rooms, which makes it harder to navigate them correctly.
+
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
+1. Add more pickable and usable items for affecting players score.
+2. Add more rooms in order to make the game harder.
+3. Use a wooden doll item, which is located in the Warehouse room. - Wooden doll, is an item, which currently is not used in any room.
+4. Add command words like drop, or use, to use items and drop them.
+5. Adding npcs, to interact with them.
