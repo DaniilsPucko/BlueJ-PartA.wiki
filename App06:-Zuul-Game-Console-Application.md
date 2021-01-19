@@ -26,6 +26,7 @@ The game prototype must include the following new features:-
 2. Lab cannot be accessed without a key.
 3. Card
 4. Office cannot be accessed without a card.
+5. Energy drink - restores 20 hp.
 
 ## Software Design
 ### UML Use Case Diagram (20 Marks for 10 use cases)
