@@ -40,9 +40,17 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 | East from Shop  | "Go Backyard" from shop | Enter Backyard | Entered backyard | |    
+| 02 | West from Shop | "Go Warehouse" from shop | Enter Warehouse | Entered warehouse  | |    
+| 03 | Wrong Direction | "Go Home" from shop | "You cannot go there." |"You cannot go there."  | |
+| 03 | Enter locked location | "Go Lab" from outside | "You need a key to open this door" |"You need a key to open this door"  | Lab is locked until you have a key in your inventory |
+| 04 | Unlock location | "Go Lab" from outside| "You have used a key" |"You have used a key"  | Used a key and entered a Lab. |
+| 05 | Take item | "Take Energy Drink" in pub | "You drank energy drink and gained +20hp" |"You drank energy drink and gained +20hp" | Energy drink triggers affectHealth method which adds or reduces player's health |  
+| 06 | Take key | "Take Key" on backyard | "You have taken a Key" |"You have taken a Key"  | |
+| 07 | Take wrong item | "Take something" in shop | "No such item in this room" |"No such item in this room" | | 
+| 08 | Take without item | "Take" in shop | "You have not said what to take" | "You have not said what to take" | |
+| 09 | Go without place | "Go" from the shop | "You still have not typed where you want to go?" |"You still have not typed where you want to go?" | |
+| 10 | Take documentation | "Take Documentation" in office| Game ends. Win! |Game ends. | Taking documentation triggers game ending. |     
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
